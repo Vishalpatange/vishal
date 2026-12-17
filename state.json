@@ -1,45 +1,36 @@
 {
   "No Loss Only Profit Swing Trading (Fut)": [
-    "CROMPTON",
-    "INOXWIND"
+    "GODFRYPHLP",
+    "KAYNES",
+    "PATANJALI",
+    "PFC",
+    "RECLTD",
+    "SUPREMEIND",
+    "VMM"
   ],
   "Bull Doji Confirm": [],
   "Bearish Super New Futures": [],
   "Varad Bullish": [
-    "DCAL",
-    "FERMENTA",
-    "INDOSTAR",
-    "MALLCOM",
-    "MANAKSIA",
-    "PARACABLES",
-    "WEBELSOLAR",
-    "ZEELEARN"
+    "AGL",
+    "HAMPTON",
+    "KAPSTON",
+    "PARNAXLAB"
   ],
   "Stocks in Downtrend 237": [
-    "INOXWIND",
-    "TATASTEEL"
+    "ADANIGREEN",
+    "KARURVYSYA"
   ],
-  "Downtrend with Good Volume Futures": [],
+  "Downtrend with Good Volume Futures": [
+    "AUGMONT",
+    "CLEAN"
+  ],
   "Perfect Bearish Varad 2": [
-    "BFINVEST",
-    "BSLGOLDETF",
-    "EGOLD",
-    "GOLD1",
-    "GOLD360",
-    "GOLDAXIS",
-    "GOLDBEES",
-    "GOLDBND",
-    "GOLDETF",
-    "GOLDIETF",
-    "INDOSTAR",
-    "IVZINGOLD",
-    "KAYNES",
-    "MALLCOM",
-    "MANAKSIA",
-    "MARKSANS",
-    "MUTHOOTFIN",
-    "PRABHA",
-    "QGOLDHALF",
-    "SBIGOLD"
+    "J&KBANK",
+    "JNKINDIA",
+    "REMSONSIND",
+    "S&SPOWER",
+    "SGMART",
+    "SUDARSCHEM",
+    "TATVA"
   ]
 }
